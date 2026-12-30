@@ -1,0 +1,43 @@
+{
+  "datasets": [
+    {
+      "path": "data/synthesis/sol-gel_dataset_20200713.json.xz",
+      "format": ".xz",
+      "bytes": 1568696,
+      "sha256": "d7d092b7f1b35b609669eb3530b48429eb349cf68b0621ce605bee18db609df8",
+      "source": "official GitHub release",
+      "license_status": "Repository/API did not expose a machine-readable license. Retain source citation and verify terms before redistribution.",
+      "records": 9518,
+      "release_date": "2020-07-13"
+    },
+    {
+      "path": "data/synthesis/solution-synthesis_dataset_2021-8-5.json.zip",
+      "format": ".zip",
+      "bytes": 12836061,
+      "sha256": "580094bd6faf04180f61f2bb139e8cdcc948d67bf6d96065afb23832fc256418",
+      "source": "official GitHub release",
+      "license_status": "Repository/API did not expose a machine-readable license. Retain source citation and verify terms before redistribution.",
+      "records": 35675
+    },
+    {
+      "path": "data/synthesis/solid-state_dataset_20200713.json.xz",
+      "format": ".xz",
+      "bytes": 4588424,
+      "sha256": "0ae448935bc23e933fa12cabdaa044f232412ba99cf0f966a33e439f6e8334c5",
+      "source": "official GitHub release",
+      "license_status": "Repository/API did not expose a machine-readable license. Retain source citation and verify terms before redistribution.",
+      "records": 31782,
+      "release_date": "2020-07-13"
+    },
+    {
+      "path": "data/synthesis/solid-state_dataset_2019-12-03.json.xz",
+      "format": ".xz",
+      "bytes": 3391040,
+      "sha256": "7559aafabfbe6be5ceef5cfeb5cbf046ce95f10c1ae0b3536d4e5eb427777e94",
+      "source": "official GitHub release",
+      "license_status": "Repository/API did not expose a machine-readable license. Retain source citation and verify terms before redistribution.",
+      "records": 30031,
+      "release_date": "2019-12-03"
+    }
+  ]
+}
