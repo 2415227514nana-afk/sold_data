@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your research, please cite it as follows."
+title: "Scandium Labs Solid-State Battery Electrolyte Dataset"
+version: v1.9.0
+date-released: 2026-08-07
+authors:
+  - name: "Scandium Labs"
+    affiliation: "Scandium Labs"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Scandium-Labs/Scandium-Labs-Solid-State-Battery-Dataset"
+description: >
+  A unified, provenance-tracked, ML-ready dataset of Li-ion conductivity and
+  activation energy values for solid-state battery electrolyte materials across
+  11 families (sulfides, oxides, garnets, perovskites, NASICONs, halides,
+  argyrodites, hydrides, borohydrides, antiperovskites, and polymer/composites).
+
+keywords:
+  - solid-state battery
+  - lithium-ion conductivity
+  - electrolyte
+  - materials science
+  - machine learning

@@ -1,0 +1,261 @@
+[
+  {
+    "path": "data/OBELiX/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/LICENSE.txt",
+    "bytes": 17063,
+    "sha256": "76f39f2a37c62c4ad0f56fdf5c299985e568a8f0b09b77bd147df5ba20e136b3",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/README.md",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/README.md",
+    "bytes": 7252,
+    "sha256": "b9544bc9385542b4d6ccc03680bc972e871de02b28de16e23be1659ad9b4122f",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/data_README.md",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/README.md",
+    "bytes": 2061,
+    "sha256": "3a5431550a98a7ecdbfa230760436f9f72c8bec68d8df655dc359ca6b11c2899",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/raw.xlsx",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/raw.xlsx",
+    "bytes": 79696,
+    "sha256": "ef58c3b5c10b2e1f71f00bc2cafdc23d8e4a4e82f61ef94adc54f5c6753562ed",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/processed.csv",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/processed.csv",
+    "bytes": 62547,
+    "sha256": "2a57b4b4287bd56e774402c8aec313f44c33df74d26a32e4bc3196e40b051474",
+    "license": "CC-BY-4.0",
+    "records": 599
+  },
+  {
+    "path": "data/OBELiX/train_idx.csv",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/train_idx.csv",
+    "bytes": 1914,
+    "sha256": "6bd506b34d431ff233880147f934369e3d7c7f739299e10284e32927f502775a",
+    "license": "CC-BY-4.0",
+    "records": 478
+  },
+  {
+    "path": "data/OBELiX/test_idx.csv",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/test_idx.csv",
+    "bytes": 486,
+    "sha256": "0ad4cfaf5a61e85e228b2e0782a97b01469d08ac481b553622b91035a8ec719d",
+    "license": "CC-BY-4.0",
+    "records": 121
+  },
+  {
+    "path": "data/OBELiX/all.csv",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/all.csv",
+    "bytes": 114856,
+    "sha256": "54f6265ef84d16a919d08c6815f14b0fd7465fa00090bee2511c16c042e57f3c",
+    "license": "CC-BY-4.0",
+    "records": 599
+  },
+  {
+    "path": "data/OBELiX/all.xlsx",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/all.xlsx",
+    "bytes": 79696,
+    "sha256": "ef58c3b5c10b2e1f71f00bc2cafdc23d8e4a4e82f61ef94adc54f5c6753562ed",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/all_cifs.zip",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/all_cifs.zip",
+    "bytes": 292449,
+    "sha256": "90f54f781fe6c4ba014636046556ec66c3bfa909b617e7258ff50ac3dcfa027c",
+    "license": "CC-BY-4.0",
+    "cif_count": 321
+  },
+  {
+    "path": "data/OBELiX/test.csv",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/test.csv",
+    "bytes": 23220,
+    "sha256": "b2c266eb74e22f403743d52959bea7c43b1531a850994870a70dd909200e5297",
+    "license": "CC-BY-4.0",
+    "records": 121
+  },
+  {
+    "path": "data/OBELiX/test.xlsx",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/test.xlsx",
+    "bytes": 23183,
+    "sha256": "f347a9cb59ef64838658342da0a610bfcd2a940ca1db792fd0174a757255f920",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/test_cifs.zip",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/test_cifs.zip",
+    "bytes": 54992,
+    "sha256": "c6f4a26a7fc12d9bd97781ffd8195ba45d2429f0c1e9d03bc9be897666a4d86c",
+    "license": "CC-BY-4.0",
+    "cif_count": 67
+  },
+  {
+    "path": "data/OBELiX/train.csv",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/train.csv",
+    "bytes": 91889,
+    "sha256": "01d87779862807e24bc45bb2c759852f892390b99f9340f13906c54805aa8776",
+    "license": "CC-BY-4.0",
+    "records": 478
+  },
+  {
+    "path": "data/OBELiX/train.xlsx",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/train.xlsx",
+    "bytes": 73970,
+    "sha256": "da17c2ef209c73f3b03babc194be269525840f59f692d6b6f146face74628d2d",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/OBELiX/train_cifs.zip",
+    "url": "https://raw.githubusercontent.com/NRC-Mila/OBELiX/4eaac889809dd489e3bae468c45d5c0e02b9147a/data/downloads/train_cifs.zip",
+    "bytes": 238629,
+    "sha256": "b6f6e6a75dbee9b449c185c9b7d906f3885d6ba53f49c93733a6971f2cbeb751",
+    "license": "CC-BY-4.0",
+    "cif_count": 254
+  },
+  {
+    "path": "data/Caltech/ionic_conductivity_database.csv",
+    "url": "https://data.caltech.edu/api/records/23mvv-6gk43/files/ionic_conductivity_database.csv/content",
+    "bytes": 36122,
+    "sha256": "868c4bd793d7c31b929787dc69478691b27ced0440d19269075143c98ecd1545",
+    "license": "CC0-1.0",
+    "records": 571
+  },
+  {
+    "path": "data/Scandium_Labs/README.md",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/README.md",
+    "bytes": 6574,
+    "sha256": "ba10fd2247ed3a9dca6e53393defdf51ca1ac6ba9c416305152477152e83f4d4",
+    "license": "CC-BY-4.0 (Scandium authored documentation)"
+  },
+  {
+    "path": "data/Scandium_Labs/LICENSE",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/LICENSE",
+    "bytes": 2318,
+    "sha256": "7d4e3013b4c38a096b11349a78eccf2e7ac22ce1545034c4af108015a0041fbf",
+    "license": "CC-BY-4.0 (Scandium authored documentation)"
+  },
+  {
+    "path": "data/Scandium_Labs/LICENSE_BREAKDOWN.md",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/LICENSE_BREAKDOWN.md",
+    "bytes": 4618,
+    "sha256": "5453afe694a246326766894f65a68105300382bfdcceaf65b273c7ac96dd5968",
+    "license": "CC-BY-4.0 (Scandium authored documentation)"
+  },
+  {
+    "path": "data/Scandium_Labs/CITATION.cff",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/CITATION.cff",
+    "bytes": 837,
+    "sha256": "999188c5d0d86aecdc6173c96d04776b54a9c74eaf0b7d36aafe7af41255ccce",
+    "license": "CC-BY-4.0 (Scandium authored documentation)"
+  },
+  {
+    "path": "data/Zirconia/real_data/crystal_structure_dict.csv",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\crystal_structure_dict.csv",
+    "bytes": 121,
+    "sha256": "53d1a90b596f08a77393f958c5966e4ed4b3907ef8e6db5115e50b145aa795ef",
+    "license": "CC-BY-4.0",
+    "records": 7
+  },
+  {
+    "path": "data/Zirconia/real_data/material_samples.csv",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\material_samples.csv",
+    "bytes": 253017,
+    "sha256": "93d5d04505f1b085fd301ab5e9a14574d15581ae63a482af0747830762fc43af",
+    "license": "CC-BY-4.0",
+    "records": 1351
+  },
+  {
+    "path": "data/Zirconia/real_data/sample_crystal_phases.csv",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\sample_crystal_phases.csv",
+    "bytes": 13722,
+    "sha256": "2285f5d9c1c7c6a6d2002fef4c1f7ff61f7329f056b91e5479f77cebf0a7e860",
+    "license": "CC-BY-4.0",
+    "records": 1496
+  },
+  {
+    "path": "data/Zirconia/real_data/sample_data.xlsx",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\sample_data.xlsx",
+    "bytes": 133069,
+    "sha256": "a9e67c563ff27cf596ce3d7f0e682bd08ecb4992e9c64a0addd57d04a957efad",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "path": "data/Zirconia/real_data/sample_dopants.csv",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\sample_dopants.csv",
+    "bytes": 56929,
+    "sha256": "d1163aa3bde8a0ad1a31bc7a762998681e4e10a920a17051f0865e2ffc99d095",
+    "license": "CC-BY-4.0",
+    "records": 2269
+  },
+  {
+    "path": "data/Zirconia/real_data/sintering_steps.csv",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\sintering_steps.csv",
+    "bytes": 29206,
+    "sha256": "5406dfdb192aea38693cdc1b6ec03d5812c87b54c36ef13b5a00cda997765c3c",
+    "license": "CC-BY-4.0",
+    "records": 1310
+  },
+  {
+    "path": "data/Zirconia/real_data/source_provenance_summary.csv",
+    "url": "https://doi.org/10.5281/zenodo.20587562",
+    "archive_member": "real_data\\source_provenance_summary.csv",
+    "bytes": 10431,
+    "sha256": "c6f817bf3006a129e840e656e820902a65261f4c5c852561a739699d3c1ca047",
+    "license": "CC-BY-4.0",
+    "records": 53
+  },
+  {
+    "path": "data/Scandium_Labs/verified/train-00000-of-00001.parquet",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/data/verified/train-00000-of-00001.parquet",
+    "bytes": 291068,
+    "sha256": "5777060b8d036340b5b9ef82f038f0b96a24a340a6ac1053f02bc86938c59c3e",
+    "license": "CC-BY-4.0 (literature-mined/consensus)",
+    "records": 183
+  },
+  {
+    "path": "data/Scandium_Labs/verified/experimental_labels.csv",
+    "derived_from": "data/Scandium_Labs/verified/train-00000-of-00001.parquet",
+    "bytes": 29015,
+    "sha256": "003a63a5c357412c3a60b26c05c5cbea43b17ab299cfbba3dc3acb0f07c6e8c1",
+    "license": "CC-BY-4.0 (derived column subset)",
+    "records": 183
+  },
+  {
+    "path": "data/Scandium_Labs/consensus/train-00000-of-00001.parquet",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/data/consensus/train-00000-of-00001.parquet",
+    "bytes": 40406,
+    "sha256": "d420a07f1f3570fde228a4121c6399e1095b7afc527e848b076854d6faf45ca8",
+    "license": "CC-BY-4.0 (literature-mined/consensus)",
+    "records": 427
+  },
+  {
+    "path": "data/Scandium_Labs/gold_benchmark/train-00000-of-00001.parquet",
+    "url": "https://huggingface.co/datasets/Scandium-Labs/solid-state-electrolyte-conductivity/resolve/3c5bfa9c7fb17bdc78da4146dfea41c88c3027c7/data/gold_benchmark/train-00000-of-00001.parquet",
+    "bytes": 336295,
+    "sha256": "8109defbcd24acb5c26179d874b1a6047e03c78ab0ceb93577a3ea0d621cf33e",
+    "license": "CC-BY-4.0 (literature-mined/consensus)",
+    "records": 165
+  },
+  {
+    "path": "data/Scandium_Labs/gold_benchmark/experimental_labels.csv",
+    "derived_from": "data/Scandium_Labs/gold_benchmark/train-00000-of-00001.parquet",
+    "bytes": 26153,
+    "sha256": "d6ba8cab134fcba50a5665aabebbc79ecb8e8f1a67db8c8083efaad8da6b3ceb",
+    "license": "CC-BY-4.0 (derived column subset)",
+    "records": 165
+  }
+]

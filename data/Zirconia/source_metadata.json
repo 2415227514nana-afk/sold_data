@@ -1,0 +1,133 @@
+{
+  "created": "2026-06-08T03:50:09.712810+00:00",
+  "modified": "2026-06-08T03:50:09.922832+00:00",
+  "id": 20587562,
+  "conceptrecid": "20569853",
+  "doi": "10.5281/zenodo.20587562",
+  "conceptdoi": "10.5281/zenodo.20569853",
+  "doi_url": "https://doi.org/10.5281/zenodo.20587562",
+  "metadata": {
+    "title": "A curated experimental and physics-constrained benchmark dataset for doped zirconia ionic conductivity",
+    "doi": "10.5281/zenodo.20587562",
+    "publication_date": "2026-06-08",
+    "description": "This dataset contains a three-layer data resource for doped zirconia ionic conductivity: the source Excel workbook sample_data.xlsx, 1,351 curated experimental reference records, a normalised composition-processing-property relational schema, and a frozen physics-constrained synthetic benchmark with 1,025,619 raw synthetic material-sample records and 1,025,612 compliant synthetic material-sample records. The files are organised as linked tables for material samples, dopants, sintering steps, crystal phases and dictionaries, with source-level provenance, validation outputs, downstream machine-learning validation results, figure source data, a manifest and SHA-256 checksums. The synthetic records are intended as a fixed benchmark for model testing and synthetic-data validation, not as replacements for experimental measurements. Version 1.0.7 adds reproducible Materials Project re-query metadata, raw Materials Project entry records, a reproducible phase-stability table and revised source data for the main-text phase-agreement figure. Version 1.0.8 updates the dataset README citation to match the current published data record. Version 1.0.9 uses the dataset concept DOI in the package README while preserving the version-specific DOI in the Zenodo record metadata. Version 1.0.10 refreshes the manuscript figure files, manifest and source-data package after manuscript streamlining. Version 1.0.11 refreshes the workflow figure, manuscript source and manifest after final manuscript compression.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Zhang, Qikai",
+        "affiliation": "Zhejiang University"
+      },
+      {
+        "name": "Jin, Zhihao",
+        "affiliation": "Suzhou Laboratory"
+      },
+      {
+        "name": "Zhang, Fan",
+        "affiliation": "Zhejiang University"
+      }
+    ],
+    "keywords": [
+      "doped zirconia",
+      "ionic conductivity",
+      "solid oxide fuel cells",
+      "materials informatics",
+      "synthetic data",
+      "technical validation"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.20587550",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "doi"
+      }
+    ],
+    "version": "1.0.11",
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 11,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "20569853"
+          }
+        }
+      ]
+    }
+  },
+  "title": "A curated experimental and physics-constrained benchmark dataset for doped zirconia ionic conductivity",
+  "links": {
+    "self": "https://zenodo.org/api/records/20587562",
+    "self_html": "https://zenodo.org/records/20587562",
+    "preview_html": "https://zenodo.org/records/20587562?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.20587562",
+    "self_doi": "https://doi.org/10.5281/zenodo.20587562",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20587562",
+    "reserve_doi": "https://zenodo.org/api/records/20587562/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/20569853",
+    "parent_html": "https://zenodo.org/records/20569853",
+    "parent_doi": "https://doi.org/10.5281/zenodo.20569853",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20569853",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20587562/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20587562/sequence/default",
+    "files": "https://zenodo.org/api/records/20587562/files",
+    "media_files": "https://zenodo.org/api/records/20587562/media-files",
+    "latest": "https://zenodo.org/api/records/20587562/versions/latest",
+    "latest_html": "https://zenodo.org/records/20587562/latest",
+    "versions": "https://zenodo.org/api/records/20587562/versions",
+    "draft": "https://zenodo.org/api/records/20587562/draft",
+    "access_links": "https://zenodo.org/api/records/20587562/access/links",
+    "access_grants": "https://zenodo.org/api/records/20587562/access/grants",
+    "access_users": "https://zenodo.org/api/records/20587562/access/users",
+    "access_request": "https://zenodo.org/api/records/20587562/access/request",
+    "access": "https://zenodo.org/api/records/20587562/access",
+    "communities": "https://zenodo.org/api/records/20587562/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/20587562/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/20587562/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/20587562/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/20587562/quota-increase",
+    "requests": "https://zenodo.org/api/records/20587562/requests"
+  },
+  "updated": "2026-06-08T03:50:09.922832+00:00",
+  "recid": "20587562",
+  "revision": 3,
+  "files": [
+    {
+      "id": "e6d4a8e8-5f73-4746-bfb4-569ee84a634f",
+      "key": "conductivity_dataset_sdata_release_v1.0.11_20260608.zip",
+      "size": 72684679,
+      "checksum": "md5:f015688c844a1d7c3e2f9595270945d1",
+      "links": {
+        "self": "https://zenodo.org/api/records/20587562/files/conductivity_dataset_sdata_release_v1.0.11_20260608.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1677453"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 244,
+    "unique_downloads": 120,
+    "views": 434,
+    "unique_views": 414,
+    "version_downloads": 196,
+    "version_unique_downloads": 72,
+    "version_unique_views": 140,
+    "version_views": 144
+  },
+  "state": "done",
+  "submitted": true
+}
