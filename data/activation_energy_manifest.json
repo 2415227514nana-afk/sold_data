@@ -1,0 +1,26 @@
+{
+  "datasets": [
+    {
+      "path": "data/activation_energy/oxygen_ion_conductor_dataset.csv",
+      "bytes": 122657,
+      "sha256": "8ec66b131bae79f8520f7cf40e91e2be2541995939bc43b744eaac627f4fad34",
+      "md5": "45f25ce4ef0240271ee5c35ea75400f1",
+      "license": "CC BY 4.0",
+      "source": "Zenodo official record",
+      "records": 483
+    },
+    {
+      "path": "data/activation_energy/lisic_activation.xlsx",
+      "bytes": 11010,
+      "sha256": "8124351f9036fedb9f4b09882825df2af9b9203882853165cb16ba85591b9af9",
+      "md5": "00656d2fb7c91d76da6ccab9b7a8aa21",
+      "license": "CC BY 4.0",
+      "source": "Zenodo official record",
+      "sheets": {
+        "conductivity": 19,
+        "effective activation energy": 6
+      }
+    }
+  ],
+  "notes": "Oxygen-ion records are not lithium-ion records. The spreadsheet is an experiment-specific composite electrolyte dataset."
+}
