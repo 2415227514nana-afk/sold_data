@@ -1,0 +1,29 @@
+{
+  "input_record_count_before_exact_dedup": 8430,
+  "output_record_count": 8430,
+  "columns": [
+    "source_dataset",
+    "source_table",
+    "source_record_id",
+    "formula_or_composition",
+    "temperature_original",
+    "ionic_conductivity_original",
+    "mobile_ion",
+    "original_fields_json",
+    "duplicate_status",
+    "duplicate_group_id",
+    "conflict_group_id"
+  ],
+  "counts_by_dataset": {
+    "OBELiX": 599,
+    "Caltech": 571,
+    "Scandium_Labs": 775,
+    "Zirconia": 6485
+  },
+  "duplicate_status_counts": {
+    "unique": 5919,
+    "conflict_same_key": 2511
+  },
+  "conflict_groups": 378,
+  "note": "Every source label is preserved in original_fields_json. Original values are never changed or numerically inferred."
+}
