@@ -9,6 +9,8 @@
     "temperature_original",
     "ionic_conductivity_original",
     "mobile_ion",
+    "temperature_with_unit",
+    "ionic_conductivity_with_unit",
     "original_fields_json",
     "duplicate_status",
     "duplicate_group_id",
